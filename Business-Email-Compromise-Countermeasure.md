@@ -9,7 +9,10 @@ Most attackers have compromised partner accounts.  If they had compromised the v
 
 # Solution:
 
-Some machine learning algorithms / AI / natural language processing on the Office 365 / exchange server side to filter out some business email compromise attacks.
+Some machine learning algorithms / AI / natural language processing on the Office 365 / exchange server side to filter or alert out some business email compromise attacks.
+
+Some of these requests may be legitimate notifcation.  Please buy XYZ, sell ABC, credit account QXY. Let me know how cash to deposit, etc.
+
 
 Currently, suspect spam emails have a warning sticker on them.  
 
