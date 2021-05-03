@@ -11,18 +11,18 @@ Most attackers have compromised partner accounts.  If they had compromised the v
 
 Some machine learning algorithms / AI / natural language processing on the Office 365 / exchange server side to filter or alert out some business email compromise attacks.
 
-Some of these requests may be legitimate notifcation.  Please buy XYZ, sell ABC, credit account QXY. Let me know how cash to deposit, etc.
+Some of these requests may be legitimate notifications and activity.  Please buy XYZ, sell ABC, credit account QXY. Let me know how cash to deposit, etc.
 
+We are not looking to stop all attacks. This assumes that you have protected and train your staff to stop internal compromise.  It is more targeted at external partner compromises.
 
 Currently, suspect spam emails have a warning sticker on them.  
-
 
 Rather than stick on an external email warning, like the big exchange header/footer templates.  
 Then we run a wizard or workflow to push people down the right process.
 
-We could have a flag / notification client side and then kick off a flow like process for end-users.  We could standard business process templates that small / medium / large customers could remind users on what to do.
+We could have a flag / notification client side and then kick off a flow like process for end-users.  We could standard business process templates that small / medium / large customers could remind users on what to do.  
 
-Have a process / reminder to do the out of band validation check, video conference or in life call with the sender to verify details.  Not sure how much of this is inside an Azure/Office 365 tenant, what could be served / run out of Microsoft world.
+It may involve calling back end requestors, etc.   Have a process / reminder to do the out of band validation check, video conference or in life call with the sender to verify details.  Not sure how much of this is inside an Azure/Office 365 tenant, what could be served / run out of Microsoft world.
 
 This sounds rather random - it is a work in progress, I'm working on trying to visualize this and put some UX flows / back end data flows into Github or something.
 
@@ -41,3 +41,12 @@ I'm assuming Microsoft will have product teams and managers that look after vari
 There is a managed defender for partners, so you can see Microsoft defender alerts against certain tenants. Then import this data into your SIEM solution.
 
 
+## Links:
+https://www2.deloitte.com/us/en/pages/advisory/articles/five-ways-mitigate-risk-business-email-compromise.html
+See step (5).
+
+many of the technical controls are email server side, that Office 365 would normally cover.
+
+### Technical controls:
+https://www.techrepublic.com/article/how-to-protect-your-organization-against-business-email-compromise-attacks/
+https://www.proofpoint.com/us/threat-reference/business-email-compromise
