@@ -16,7 +16,8 @@ Some of these requests may be legitimate notifications and activity.  Please buy
 We are not looking to stop all attacks. This assumes that you have protected and train your staff to stop internal compromise.  It is more targeted at external partner compromises.
 
 Currently, suspect spam emails have a warning sticker on them.  
-[example of warning email](https://gcits.com/wp-content/uploads/PhishingEmailWithWarning.png)
+![Sample of warning email](https://gcits.com/wp-content/uploads/PhishingEmailWithWarning.png)
+
 
 Rather than stick on an external email warning, like the big exchange header/footer templates.  
 
