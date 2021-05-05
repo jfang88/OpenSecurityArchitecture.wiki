@@ -16,8 +16,10 @@ Some of these requests may be legitimate notifications and activity.  Please buy
 We are not looking to stop all attacks. This assumes that you have protected and train your staff to stop internal compromise.  It is more targeted at external partner compromises.
 
 Currently, suspect spam emails have a warning sticker on them.  
+[example of warning email](https://gcits.com/wp-content/uploads/PhishingEmailWithWarning.png)
 
 Rather than stick on an external email warning, like the big exchange header/footer templates.  
+
 Then we run a wizard or workflow to push people down the right process.
 
 We could have a flag / notification client side and then kick off a flow like process for end-users.  We could standard business process templates that small / medium / large customers could remind users on what to do.  
