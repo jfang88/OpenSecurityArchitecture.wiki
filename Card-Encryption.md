@@ -1,0 +1,8 @@
+That's how a normal EMV contactless works, not only Apple pay. Every plastic with a chip and the paywave/paypass logo use "single use tokens" aka transaction cryptograms (ARQC). The POS doesn't need to "support Apple pay", they just need to support contactless EMV.
+
+What apple/Google/Samsung pay do on top of that is tokenizing the PAN, which means that when you "add your card to Apple pay" you don't actually add your card, you add a different 16digits number which is linked to it (it is actually mostly visa or MasterCard token services doing that: VTS/MDES..except for very few issuers who handle PAN tokenization themselves).
+The way the tx cryptogram (the "single use token") is generated during a tx has nothing to do with the card number, and it's the same in all the *pay, any plastic with a chip that supports paywave/paypass (unionpay is similar in principle, but the key derivation and cryptogram creation function is different - based on different crypto).
+
+I know all the articles online - and apple marketing itself - just talk about "tokens", so that understand it may be confusing.. but the way it works is how I described it above.
+
+(alas, except for US issued cards where, for compatibility with processors that can't validate EMV cryptograms, the phone must sent the whole magstripe track2 data - which include PAN, cardholder name, etc. It's called MSD mode, apple pay also use that for US issued credit cards, and this is why when apple pay launched, EU issued cards on Apple pay did not work on US POS..the issuer did opt out for MSD compatibility, because it increased their risk profile)
